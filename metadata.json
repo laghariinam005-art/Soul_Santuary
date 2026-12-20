@@ -1,0 +1,6 @@
+{
+  "name": "Soul Sanctuary Pakistan",
+  "description": "A Center for Self Mastery & Conscious Living. Explore yoga, meditation, breathwork, retreats, and community gatherings at Eco Haveli in Banigala, Islamabad, and across Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
